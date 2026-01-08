@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/light_blue_bg"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aman Teaching Hub &amp;     Food Center"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#1A1A1A"
+        android:layout_marginTop="25dp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#E3E7ED"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Order 1 -->
+    <EditText
+        android:id="@+id/eT1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Order 1"
+        android:inputType="textPersonName"
+        android:textColor="#000000"
+        android:textColorHint="#555555"
+        android:backgroundTint="#000000"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Order 2 -->
+    <EditText
+        android:id="@+id/eT2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Order 2"
+        android:inputType="textPersonName"
+        android:textColor="#000000"
+        android:textColorHint="#555555"
+        android:backgroundTint="#000000"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Order 3 -->
+    <EditText
+        android:id="@+id/eT3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Order 3"
+        android:inputType="textPersonName"
+        android:textColor="#000000"
+        android:textColorHint="#555555"
+        android:backgroundTint="#000000"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Order 4 -->
+    <EditText
+        android:id="@+id/eT4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Order 4"
+        android:inputType="textPersonName"
+        android:textColor="#000000"
+        android:textColorHint="#555555"
+        android:backgroundTint="#000000"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/btnOrder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ORDER NOW"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#000000"
+        android:padding="14dp"/>
+
+</LinearLayout>
